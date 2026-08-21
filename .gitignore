@@ -1,0 +1,66 @@
+# 环境变量 / 凭据 —— 永远不进 git
+.env
+.env.*
+*.pem
+*.key
+api_keys.txt
+credentials.txt
+
+# 临时状态报告（阶段性交付清单，不进最终仓库）
+STATUS.md
+
+# 原始素材 / 参考资料（用户提供，不入仓库）
+*.txt
+!papers/**/*.md
+!skill/**/*.md
+!summary/**/*.md
+!README.md
+!LICENSE
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志 / 临时文件
+*.log
+logs/
+tmp/
+.cache/
+
+# 大文件 / 二进制（这个项目目前没有，但保持防御性）
+*.pdf
+!papers/**/*.md
+*.zip
+*.tar.gz
+*.db
+*.sqlite3
+
+# 子代理产物（防止临时 transcript 误入）
+.cache/
+cache/
+
+# raw 文件夹是给原文 PDF 留的入口（如果将来下载 PDF 不进 git）
+papers/raw/*
+!papers/raw/.gitkeep
